@@ -1,0 +1,361 @@
+﻿id,text,category,sentiment,priority,language,source,manually_reviewed
+AWZ_0001,The road is badly damaged and needs urgent repair.,Roads & Infrastructure,Negative,Medium,English,Synthetic,False
+AWZ_0002,Large potholes are making travel difficult.,Roads & Infrastructure,Negative,Medium,English,Synthetic,False
+AWZ_0003,Road conditions have worsened in our area.,Roads & Infrastructure,Negative,Medium,English,Synthetic,False
+AWZ_0004,The broken road is causing problems for residents.,Roads & Infrastructure,Negative,Medium,English,Synthetic,False
+AWZ_0005,We are disappointed with the poor road maintenance.,Roads & Infrastructure,Negative,Medium,English,Synthetic,False
+AWZ_0006,The road in our area requires inspection.,Roads & Infrastructure,Neutral,Medium,English,Synthetic,False
+AWZ_0007,Residents have reported potholes on the main road.,Roads & Infrastructure,Neutral,Medium,English,Synthetic,False
+AWZ_0008,Road repair work is currently pending.,Roads & Infrastructure,Neutral,Medium,English,Synthetic,False
+AWZ_0009,The condition of the street needs assessment.,Roads & Infrastructure,Neutral,Medium,English,Synthetic,False
+AWZ_0010,The road maintenance issue has been reported.,Roads & Infrastructure,Neutral,Medium,English,Synthetic,False
+AWZ_0011,The road has been repaired and travel is easier now.,Roads & Infrastructure,Positive,Medium,English,Synthetic,False
+AWZ_0012,We appreciate the improved road conditions.,Roads & Infrastructure,Positive,Medium,English,Synthetic,False
+AWZ_0013,The new road surface has made commuting better.,Roads & Infrastructure,Positive,Medium,English,Synthetic,False
+AWZ_0014,Road maintenance has improved in our area.,Roads & Infrastructure,Positive,Medium,English,Synthetic,False
+AWZ_0015,Thank you for repairing the damaged street.,Roads & Infrastructure,Positive,Medium,English,Synthetic,False
+AWZ_0016,ہماری سڑک بری طرح ٹوٹ پھوٹ کا شکار ہے۔,Roads & Infrastructure,Negative,Medium,Urdu,Synthetic,False
+AWZ_0017,سڑک کے گڑھوں کی وجہ سے سفر مشکل ہو گیا ہے۔,Roads & Infrastructure,Negative,Medium,Urdu,Synthetic,False
+AWZ_0018,علاقے میں سڑکوں کی حالت خراب ہو چکی ہے۔,Roads & Infrastructure,Negative,Medium,Urdu,Synthetic,False
+AWZ_0019,ٹوٹے ہوئے راستے سے رہائشی پریشان ہیں۔,Roads & Infrastructure,Negative,Medium,Urdu,Synthetic,False
+AWZ_0020,سڑکوں کی ناقص مرمت پر ہمیں شکایت ہے۔,Roads & Infrastructure,Negative,Medium,Urdu,Synthetic,False
+AWZ_0021,ہماری سڑک کا معائنہ کرنے کی ضرورت ہے۔,Roads & Infrastructure,Neutral,Medium,Urdu,Synthetic,False
+AWZ_0022,مرکزی سڑک پر گڑھوں کی اطلاع دی گئی ہے۔,Roads & Infrastructure,Neutral,Medium,Urdu,Synthetic,False
+AWZ_0023,سڑک کی مرمت کا کام ابھی باقی ہے۔,Roads & Infrastructure,Neutral,Medium,Urdu,Synthetic,False
+AWZ_0024,گلی کی حالت کا جائزہ لینا ضروری ہے۔,Roads & Infrastructure,Neutral,Medium,Urdu,Synthetic,False
+AWZ_0025,سڑک کی دیکھ بھال کا مسئلہ رپورٹ کیا گیا ہے۔,Roads & Infrastructure,Neutral,Medium,Urdu,Synthetic,False
+AWZ_0026,ہماری سڑک کی مرمت کر دی گئی ہے۔,Roads & Infrastructure,Positive,Medium,Urdu,Synthetic,False
+AWZ_0027,سڑک کی بہتر حالت پر ہم شکر گزار ہیں۔,Roads & Infrastructure,Positive,Medium,Urdu,Synthetic,False
+AWZ_0028,نئی سڑک سے سفر آسان ہو گیا ہے۔,Roads & Infrastructure,Positive,Medium,Urdu,Synthetic,False
+AWZ_0029,علاقے میں سڑکوں کی دیکھ بھال بہتر ہوئی ہے۔,Roads & Infrastructure,Positive,Medium,Urdu,Synthetic,False
+AWZ_0030,خراب گلی کی مرمت کرنے پر شکریہ۔,Roads & Infrastructure,Positive,Medium,Urdu,Synthetic,False
+AWZ_0031,Hamari sarak bohat kharab hai aur foran marammat chahiye.,Roads & Infrastructure,Negative,Medium,Roman Urdu,Synthetic,False
+AWZ_0032,Sarak ke garhon ki wajah se safar mushkil hai.,Roads & Infrastructure,Negative,Medium,Roman Urdu,Synthetic,False
+AWZ_0033,Hamare ilaqay mein sarak ki halat kharab ho gayi hai.,Roads & Infrastructure,Negative,Medium,Roman Urdu,Synthetic,False
+AWZ_0034,Tooti hui sarak se rehaishi pareshan hain.,Roads & Infrastructure,Negative,Medium,Roman Urdu,Synthetic,False
+AWZ_0035,Sarak ki naaqis marammat par humein shikayat hai.,Roads & Infrastructure,Negative,Medium,Roman Urdu,Synthetic,False
+AWZ_0036,Hamari sarak ka muaina karne ki zaroorat hai.,Roads & Infrastructure,Neutral,Medium,Roman Urdu,Synthetic,False
+AWZ_0037,Markazi sarak par garhon ki report di gayi hai.,Roads & Infrastructure,Neutral,Medium,Roman Urdu,Synthetic,False
+AWZ_0038,Sarak ki marammat ka kaam abhi baqi hai.,Roads & Infrastructure,Neutral,Medium,Roman Urdu,Synthetic,False
+AWZ_0039,Gali ki halat ka jaiza lena zaroori hai.,Roads & Infrastructure,Neutral,Medium,Roman Urdu,Synthetic,False
+AWZ_0040,Sarak ki dekh bhaal ka masla report hua hai.,Roads & Infrastructure,Neutral,Medium,Roman Urdu,Synthetic,False
+AWZ_0041,Hamari sarak ki marammat kar di gayi hai.,Roads & Infrastructure,Positive,Medium,Roman Urdu,Synthetic,False
+AWZ_0042,Behtar sarak ki wajah se safar asaan ho gaya hai.,Roads & Infrastructure,Positive,Medium,Roman Urdu,Synthetic,False
+AWZ_0043,Nayi sarak se aamad o raft mein behtari aayi hai.,Roads & Infrastructure,Positive,Medium,Roman Urdu,Synthetic,False
+AWZ_0044,Ilaqay mein sarak ki dekh bhaal behtar hui hai.,Roads & Infrastructure,Positive,Medium,Roman Urdu,Synthetic,False
+AWZ_0045,Tooti gali theek karne par shukriya.,Roads & Infrastructure,Positive,Medium,Roman Urdu,Synthetic,False
+AWZ_0046,The water supply in our area is very poor.,Water Supply,Negative,Medium,English,Synthetic,False
+AWZ_0047,Residents are facing serious problems with water supply.,Water Supply,Negative,Medium,English,Synthetic,False
+AWZ_0048,We are unhappy with the current condition of water supply.,Water Supply,Negative,Medium,English,Synthetic,False
+AWZ_0049,The water supply in our area needs an inspection.,Water Supply,Neutral,Medium,English,Synthetic,False
+AWZ_0050,Residents have submitted a report about water supply.,Water Supply,Neutral,Medium,English,Synthetic,False
+AWZ_0051,The current condition of water supply requires assessment.,Water Supply,Neutral,Medium,English,Synthetic,False
+AWZ_0052,The water supply has improved in our area.,Water Supply,Positive,Medium,English,Synthetic,False
+AWZ_0053,Residents appreciate the better water supply.,Water Supply,Positive,Medium,English,Synthetic,False
+AWZ_0054,We are satisfied with the recent improvement in water supply.,Water Supply,Positive,Medium,English,Synthetic,False
+AWZ_0055,ہمارے علاقے میں پانی کی فراہمی کی صورتحال بہت خراب ہے۔,Water Supply,Negative,Medium,Urdu,Synthetic,False
+AWZ_0056,رہائشیوں کو پانی کی فراہمی کے حوالے سے مشکلات کا سامنا ہے۔,Water Supply,Negative,Medium,Urdu,Synthetic,False
+AWZ_0057,ہم پانی کی فراہمی کی موجودہ حالت سے مطمئن نہیں ہیں۔,Water Supply,Negative,Medium,Urdu,Synthetic,False
+AWZ_0058,ہمارے علاقے میں پانی کی فراہمی کا معائنہ ضروری ہے۔,Water Supply,Neutral,Medium,Urdu,Synthetic,False
+AWZ_0059,رہائشیوں نے پانی کی فراہمی کے بارے میں رپورٹ جمع کروائی ہے۔,Water Supply,Neutral,Medium,Urdu,Synthetic,False
+AWZ_0060,پانی کی فراہمی کی موجودہ صورتحال کا جائزہ لینا چاہیے۔,Water Supply,Neutral,Medium,Urdu,Synthetic,False
+AWZ_0061,ہمارے علاقے میں پانی کی فراہمی میں بہتری آئی ہے۔,Water Supply,Positive,Medium,Urdu,Synthetic,False
+AWZ_0062,رہائشی بہتر پانی کی فراہمی کو سراہتے ہیں۔,Water Supply,Positive,Medium,Urdu,Synthetic,False
+AWZ_0063,ہم پانی کی فراہمی میں حالیہ بہتری سے مطمئن ہیں۔,Water Supply,Positive,Medium,Urdu,Synthetic,False
+AWZ_0064,Hamare ilaqay mein pani ki farahmi ki surat e haal bohat kharab hai.,Water Supply,Negative,Medium,Roman Urdu,Synthetic,False
+AWZ_0065,Rehaishiyon ko pani ki farahmi ke hawalay se mushkilat hain.,Water Supply,Negative,Medium,Roman Urdu,Synthetic,False
+AWZ_0066,Hum pani ki farahmi ki mojooda halat se mutmain nahi hain.,Water Supply,Negative,Medium,Roman Urdu,Synthetic,False
+AWZ_0067,Hamare ilaqay mein pani ki farahmi ka muaina zaroori hai.,Water Supply,Neutral,Medium,Roman Urdu,Synthetic,False
+AWZ_0068,Rehaishiyon ne pani ki farahmi ke baray mein report jama karwai hai.,Water Supply,Neutral,Medium,Roman Urdu,Synthetic,False
+AWZ_0069,pani ki farahmi ki mojooda surat e haal ka jaiza lena chahiye.,Water Supply,Neutral,Medium,Roman Urdu,Synthetic,False
+AWZ_0070,Hamare ilaqay mein pani ki farahmi mein behtari aayi hai.,Water Supply,Positive,Medium,Roman Urdu,Synthetic,False
+AWZ_0071,Rehaishi behtar pani ki farahmi ko sarahte hain.,Water Supply,Positive,Medium,Roman Urdu,Synthetic,False
+AWZ_0072,Hum pani ki farahmi mein haal hi ki behtari se mutmain hain.,Water Supply,Positive,Medium,Roman Urdu,Synthetic,False
+AWZ_0073,The electricity service in our area is very poor.,Electricity,Negative,Medium,English,Synthetic,False
+AWZ_0074,Residents are facing serious problems with electricity service.,Electricity,Negative,Medium,English,Synthetic,False
+AWZ_0075,We are unhappy with the current condition of electricity service.,Electricity,Negative,Medium,English,Synthetic,False
+AWZ_0076,The electricity service in our area needs an inspection.,Electricity,Neutral,Medium,English,Synthetic,False
+AWZ_0077,Residents have submitted a report about electricity service.,Electricity,Neutral,Medium,English,Synthetic,False
+AWZ_0078,The current condition of electricity service requires assessment.,Electricity,Neutral,Medium,English,Synthetic,False
+AWZ_0079,The electricity service has improved in our area.,Electricity,Positive,Medium,English,Synthetic,False
+AWZ_0080,Residents appreciate the better electricity service.,Electricity,Positive,Medium,English,Synthetic,False
+AWZ_0081,We are satisfied with the recent improvement in electricity service.,Electricity,Positive,Medium,English,Synthetic,False
+AWZ_0082,ہمارے علاقے میں بجلی کی فراہمی کی صورتحال بہت خراب ہے۔,Electricity,Negative,Medium,Urdu,Synthetic,False
+AWZ_0083,رہائشیوں کو بجلی کی فراہمی کے حوالے سے مشکلات کا سامنا ہے۔,Electricity,Negative,Medium,Urdu,Synthetic,False
+AWZ_0084,ہم بجلی کی فراہمی کی موجودہ حالت سے مطمئن نہیں ہیں۔,Electricity,Negative,Medium,Urdu,Synthetic,False
+AWZ_0085,ہمارے علاقے میں بجلی کی فراہمی کا معائنہ ضروری ہے۔,Electricity,Neutral,Medium,Urdu,Synthetic,False
+AWZ_0086,رہائشیوں نے بجلی کی فراہمی کے بارے میں رپورٹ جمع کروائی ہے۔,Electricity,Neutral,Medium,Urdu,Synthetic,False
+AWZ_0087,بجلی کی فراہمی کی موجودہ صورتحال کا جائزہ لینا چاہیے۔,Electricity,Neutral,Medium,Urdu,Synthetic,False
+AWZ_0088,ہمارے علاقے میں بجلی کی فراہمی میں بہتری آئی ہے۔,Electricity,Positive,Medium,Urdu,Synthetic,False
+AWZ_0089,رہائشی بہتر بجلی کی فراہمی کو سراہتے ہیں۔,Electricity,Positive,Medium,Urdu,Synthetic,False
+AWZ_0090,ہم بجلی کی فراہمی میں حالیہ بہتری سے مطمئن ہیں۔,Electricity,Positive,Medium,Urdu,Synthetic,False
+AWZ_0091,Hamare ilaqay mein bijli ki farahmi ki surat e haal bohat kharab hai.,Electricity,Negative,Medium,Roman Urdu,Synthetic,False
+AWZ_0092,Rehaishiyon ko bijli ki farahmi ke hawalay se mushkilat hain.,Electricity,Negative,Medium,Roman Urdu,Synthetic,False
+AWZ_0093,Hum bijli ki farahmi ki mojooda halat se mutmain nahi hain.,Electricity,Negative,Medium,Roman Urdu,Synthetic,False
+AWZ_0094,Hamare ilaqay mein bijli ki farahmi ka muaina zaroori hai.,Electricity,Neutral,Medium,Roman Urdu,Synthetic,False
+AWZ_0095,Rehaishiyon ne bijli ki farahmi ke baray mein report jama karwai hai.,Electricity,Neutral,Medium,Roman Urdu,Synthetic,False
+AWZ_0096,bijli ki farahmi ki mojooda surat e haal ka jaiza lena chahiye.,Electricity,Neutral,Medium,Roman Urdu,Synthetic,False
+AWZ_0097,Hamare ilaqay mein bijli ki farahmi mein behtari aayi hai.,Electricity,Positive,Medium,Roman Urdu,Synthetic,False
+AWZ_0098,Rehaishi behtar bijli ki farahmi ko sarahte hain.,Electricity,Positive,Medium,Roman Urdu,Synthetic,False
+AWZ_0099,Hum bijli ki farahmi mein haal hi ki behtari se mutmain hain.,Electricity,Positive,Medium,Roman Urdu,Synthetic,False
+AWZ_0100,The sanitation service in our area is very poor.,Sanitation,Negative,Medium,English,Synthetic,False
+AWZ_0101,Residents are facing serious problems with sanitation service.,Sanitation,Negative,Medium,English,Synthetic,False
+AWZ_0102,We are unhappy with the current condition of sanitation service.,Sanitation,Negative,Medium,English,Synthetic,False
+AWZ_0103,The sanitation service in our area needs an inspection.,Sanitation,Neutral,Medium,English,Synthetic,False
+AWZ_0104,Residents have submitted a report about sanitation service.,Sanitation,Neutral,Medium,English,Synthetic,False
+AWZ_0105,The current condition of sanitation service requires assessment.,Sanitation,Neutral,Medium,English,Synthetic,False
+AWZ_0106,The sanitation service has improved in our area.,Sanitation,Positive,Medium,English,Synthetic,False
+AWZ_0107,Residents appreciate the better sanitation service.,Sanitation,Positive,Medium,English,Synthetic,False
+AWZ_0108,We are satisfied with the recent improvement in sanitation service.,Sanitation,Positive,Medium,English,Synthetic,False
+AWZ_0109,ہمارے علاقے میں صفائی کا نظام کی صورتحال بہت خراب ہے۔,Sanitation,Negative,Medium,Urdu,Synthetic,False
+AWZ_0110,رہائشیوں کو صفائی کا نظام کے حوالے سے مشکلات کا سامنا ہے۔,Sanitation,Negative,Medium,Urdu,Synthetic,False
+AWZ_0111,ہم صفائی کا نظام کی موجودہ حالت سے مطمئن نہیں ہیں۔,Sanitation,Negative,Medium,Urdu,Synthetic,False
+AWZ_0112,ہمارے علاقے میں صفائی کا نظام کا معائنہ ضروری ہے۔,Sanitation,Neutral,Medium,Urdu,Synthetic,False
+AWZ_0113,رہائشیوں نے صفائی کا نظام کے بارے میں رپورٹ جمع کروائی ہے۔,Sanitation,Neutral,Medium,Urdu,Synthetic,False
+AWZ_0114,صفائی کا نظام کی موجودہ صورتحال کا جائزہ لینا چاہیے۔,Sanitation,Neutral,Medium,Urdu,Synthetic,False
+AWZ_0115,ہمارے علاقے میں صفائی کا نظام میں بہتری آئی ہے۔,Sanitation,Positive,Medium,Urdu,Synthetic,False
+AWZ_0116,رہائشی بہتر صفائی کا نظام کو سراہتے ہیں۔,Sanitation,Positive,Medium,Urdu,Synthetic,False
+AWZ_0117,ہم صفائی کا نظام میں حالیہ بہتری سے مطمئن ہیں۔,Sanitation,Positive,Medium,Urdu,Synthetic,False
+AWZ_0118,Hamare ilaqay mein safai ka nizam ki surat e haal bohat kharab hai.,Sanitation,Negative,Medium,Roman Urdu,Synthetic,False
+AWZ_0119,Rehaishiyon ko safai ka nizam ke hawalay se mushkilat hain.,Sanitation,Negative,Medium,Roman Urdu,Synthetic,False
+AWZ_0120,Hum safai ka nizam ki mojooda halat se mutmain nahi hain.,Sanitation,Negative,Medium,Roman Urdu,Synthetic,False
+AWZ_0121,Hamare ilaqay mein safai ka nizam ka muaina zaroori hai.,Sanitation,Neutral,Medium,Roman Urdu,Synthetic,False
+AWZ_0122,Rehaishiyon ne safai ka nizam ke baray mein report jama karwai hai.,Sanitation,Neutral,Medium,Roman Urdu,Synthetic,False
+AWZ_0123,safai ka nizam ki mojooda surat e haal ka jaiza lena chahiye.,Sanitation,Neutral,Medium,Roman Urdu,Synthetic,False
+AWZ_0124,Hamare ilaqay mein safai ka nizam mein behtari aayi hai.,Sanitation,Positive,Medium,Roman Urdu,Synthetic,False
+AWZ_0125,Rehaishi behtar safai ka nizam ko sarahte hain.,Sanitation,Positive,Medium,Roman Urdu,Synthetic,False
+AWZ_0126,Hum safai ka nizam mein haal hi ki behtari se mutmain hain.,Sanitation,Positive,Medium,Roman Urdu,Synthetic,False
+AWZ_0127,The healthcare facilities in our area is very poor.,Healthcare,Negative,Medium,English,Synthetic,False
+AWZ_0128,Residents are facing serious problems with healthcare facilities.,Healthcare,Negative,Medium,English,Synthetic,False
+AWZ_0129,We are unhappy with the current condition of healthcare facilities.,Healthcare,Negative,Medium,English,Synthetic,False
+AWZ_0130,The healthcare facilities in our area needs an inspection.,Healthcare,Neutral,Medium,English,Synthetic,False
+AWZ_0131,Residents have submitted a report about healthcare facilities.,Healthcare,Neutral,Medium,English,Synthetic,False
+AWZ_0132,The current condition of healthcare facilities requires assessment.,Healthcare,Neutral,Medium,English,Synthetic,False
+AWZ_0133,The healthcare facilities has improved in our area.,Healthcare,Positive,Medium,English,Synthetic,False
+AWZ_0134,Residents appreciate the better healthcare facilities.,Healthcare,Positive,Medium,English,Synthetic,False
+AWZ_0135,We are satisfied with the recent improvement in healthcare facilities.,Healthcare,Positive,Medium,English,Synthetic,False
+AWZ_0136,ہمارے علاقے میں صحت کی سہولیات کی صورتحال بہت خراب ہے۔,Healthcare,Negative,Medium,Urdu,Synthetic,False
+AWZ_0137,رہائشیوں کو صحت کی سہولیات کے حوالے سے مشکلات کا سامنا ہے۔,Healthcare,Negative,Medium,Urdu,Synthetic,False
+AWZ_0138,ہم صحت کی سہولیات کی موجودہ حالت سے مطمئن نہیں ہیں۔,Healthcare,Negative,Medium,Urdu,Synthetic,False
+AWZ_0139,ہمارے علاقے میں صحت کی سہولیات کا معائنہ ضروری ہے۔,Healthcare,Neutral,Medium,Urdu,Synthetic,False
+AWZ_0140,رہائشیوں نے صحت کی سہولیات کے بارے میں رپورٹ جمع کروائی ہے۔,Healthcare,Neutral,Medium,Urdu,Synthetic,False
+AWZ_0141,صحت کی سہولیات کی موجودہ صورتحال کا جائزہ لینا چاہیے۔,Healthcare,Neutral,Medium,Urdu,Synthetic,False
+AWZ_0142,ہمارے علاقے میں صحت کی سہولیات میں بہتری آئی ہے۔,Healthcare,Positive,Medium,Urdu,Synthetic,False
+AWZ_0143,رہائشی بہتر صحت کی سہولیات کو سراہتے ہیں۔,Healthcare,Positive,Medium,Urdu,Synthetic,False
+AWZ_0144,ہم صحت کی سہولیات میں حالیہ بہتری سے مطمئن ہیں۔,Healthcare,Positive,Medium,Urdu,Synthetic,False
+AWZ_0145,Hamare ilaqay mein sehat ki sahuliyat ki surat e haal bohat kharab hai.,Healthcare,Negative,Medium,Roman Urdu,Synthetic,False
+AWZ_0146,Rehaishiyon ko sehat ki sahuliyat ke hawalay se mushkilat hain.,Healthcare,Negative,Medium,Roman Urdu,Synthetic,False
+AWZ_0147,Hum sehat ki sahuliyat ki mojooda halat se mutmain nahi hain.,Healthcare,Negative,Medium,Roman Urdu,Synthetic,False
+AWZ_0148,Hamare ilaqay mein sehat ki sahuliyat ka muaina zaroori hai.,Healthcare,Neutral,Medium,Roman Urdu,Synthetic,False
+AWZ_0149,Rehaishiyon ne sehat ki sahuliyat ke baray mein report jama karwai hai.,Healthcare,Neutral,Medium,Roman Urdu,Synthetic,False
+AWZ_0150,sehat ki sahuliyat ki mojooda surat e haal ka jaiza lena chahiye.,Healthcare,Neutral,Medium,Roman Urdu,Synthetic,False
+AWZ_0151,Hamare ilaqay mein sehat ki sahuliyat mein behtari aayi hai.,Healthcare,Positive,Medium,Roman Urdu,Synthetic,False
+AWZ_0152,Rehaishi behtar sehat ki sahuliyat ko sarahte hain.,Healthcare,Positive,Medium,Roman Urdu,Synthetic,False
+AWZ_0153,Hum sehat ki sahuliyat mein haal hi ki behtari se mutmain hain.,Healthcare,Positive,Medium,Roman Urdu,Synthetic,False
+AWZ_0154,The education facilities in our area is very poor.,Education,Negative,Medium,English,Synthetic,False
+AWZ_0155,Residents are facing serious problems with education facilities.,Education,Negative,Medium,English,Synthetic,False
+AWZ_0156,We are unhappy with the current condition of education facilities.,Education,Negative,Medium,English,Synthetic,False
+AWZ_0157,The education facilities in our area needs an inspection.,Education,Neutral,Medium,English,Synthetic,False
+AWZ_0158,Residents have submitted a report about education facilities.,Education,Neutral,Medium,English,Synthetic,False
+AWZ_0159,The current condition of education facilities requires assessment.,Education,Neutral,Medium,English,Synthetic,False
+AWZ_0160,The education facilities has improved in our area.,Education,Positive,Medium,English,Synthetic,False
+AWZ_0161,Residents appreciate the better education facilities.,Education,Positive,Medium,English,Synthetic,False
+AWZ_0162,We are satisfied with the recent improvement in education facilities.,Education,Positive,Medium,English,Synthetic,False
+AWZ_0163,ہمارے علاقے میں تعلیمی سہولیات کی صورتحال بہت خراب ہے۔,Education,Negative,Medium,Urdu,Synthetic,False
+AWZ_0164,رہائشیوں کو تعلیمی سہولیات کے حوالے سے مشکلات کا سامنا ہے۔,Education,Negative,Medium,Urdu,Synthetic,False
+AWZ_0165,ہم تعلیمی سہولیات کی موجودہ حالت سے مطمئن نہیں ہیں۔,Education,Negative,Medium,Urdu,Synthetic,False
+AWZ_0166,ہمارے علاقے میں تعلیمی سہولیات کا معائنہ ضروری ہے۔,Education,Neutral,Medium,Urdu,Synthetic,False
+AWZ_0167,رہائشیوں نے تعلیمی سہولیات کے بارے میں رپورٹ جمع کروائی ہے۔,Education,Neutral,Medium,Urdu,Synthetic,False
+AWZ_0168,تعلیمی سہولیات کی موجودہ صورتحال کا جائزہ لینا چاہیے۔,Education,Neutral,Medium,Urdu,Synthetic,False
+AWZ_0169,ہمارے علاقے میں تعلیمی سہولیات میں بہتری آئی ہے۔,Education,Positive,Medium,Urdu,Synthetic,False
+AWZ_0170,رہائشی بہتر تعلیمی سہولیات کو سراہتے ہیں۔,Education,Positive,Medium,Urdu,Synthetic,False
+AWZ_0171,ہم تعلیمی سہولیات میں حالیہ بہتری سے مطمئن ہیں۔,Education,Positive,Medium,Urdu,Synthetic,False
+AWZ_0172,Hamare ilaqay mein taleemi sahuliyat ki surat e haal bohat kharab hai.,Education,Negative,Medium,Roman Urdu,Synthetic,False
+AWZ_0173,Rehaishiyon ko taleemi sahuliyat ke hawalay se mushkilat hain.,Education,Negative,Medium,Roman Urdu,Synthetic,False
+AWZ_0174,Hum taleemi sahuliyat ki mojooda halat se mutmain nahi hain.,Education,Negative,Medium,Roman Urdu,Synthetic,False
+AWZ_0175,Hamare ilaqay mein taleemi sahuliyat ka muaina zaroori hai.,Education,Neutral,Medium,Roman Urdu,Synthetic,False
+AWZ_0176,Rehaishiyon ne taleemi sahuliyat ke baray mein report jama karwai hai.,Education,Neutral,Medium,Roman Urdu,Synthetic,False
+AWZ_0177,taleemi sahuliyat ki mojooda surat e haal ka jaiza lena chahiye.,Education,Neutral,Medium,Roman Urdu,Synthetic,False
+AWZ_0178,Hamare ilaqay mein taleemi sahuliyat mein behtari aayi hai.,Education,Positive,Medium,Roman Urdu,Synthetic,False
+AWZ_0179,Rehaishi behtar taleemi sahuliyat ko sarahte hain.,Education,Positive,Medium,Roman Urdu,Synthetic,False
+AWZ_0180,Hum taleemi sahuliyat mein haal hi ki behtari se mutmain hain.,Education,Positive,Medium,Roman Urdu,Synthetic,False
+AWZ_0181,The traffic management in our area is very poor.,Traffic,Negative,Medium,English,Synthetic,False
+AWZ_0182,Residents are facing serious problems with traffic management.,Traffic,Negative,Medium,English,Synthetic,False
+AWZ_0183,We are unhappy with the current condition of traffic management.,Traffic,Negative,Medium,English,Synthetic,False
+AWZ_0184,The traffic management in our area needs an inspection.,Traffic,Neutral,Medium,English,Synthetic,False
+AWZ_0185,Residents have submitted a report about traffic management.,Traffic,Neutral,Medium,English,Synthetic,False
+AWZ_0186,The current condition of traffic management requires assessment.,Traffic,Neutral,Medium,English,Synthetic,False
+AWZ_0187,The traffic management has improved in our area.,Traffic,Positive,Medium,English,Synthetic,False
+AWZ_0188,Residents appreciate the better traffic management.,Traffic,Positive,Medium,English,Synthetic,False
+AWZ_0189,We are satisfied with the recent improvement in traffic management.,Traffic,Positive,Medium,English,Synthetic,False
+AWZ_0190,ہمارے علاقے میں ٹریفک کا نظام کی صورتحال بہت خراب ہے۔,Traffic,Negative,Medium,Urdu,Synthetic,False
+AWZ_0191,رہائشیوں کو ٹریفک کا نظام کے حوالے سے مشکلات کا سامنا ہے۔,Traffic,Negative,Medium,Urdu,Synthetic,False
+AWZ_0192,ہم ٹریفک کا نظام کی موجودہ حالت سے مطمئن نہیں ہیں۔,Traffic,Negative,Medium,Urdu,Synthetic,False
+AWZ_0193,ہمارے علاقے میں ٹریفک کا نظام کا معائنہ ضروری ہے۔,Traffic,Neutral,Medium,Urdu,Synthetic,False
+AWZ_0194,رہائشیوں نے ٹریفک کا نظام کے بارے میں رپورٹ جمع کروائی ہے۔,Traffic,Neutral,Medium,Urdu,Synthetic,False
+AWZ_0195,ٹریفک کا نظام کی موجودہ صورتحال کا جائزہ لینا چاہیے۔,Traffic,Neutral,Medium,Urdu,Synthetic,False
+AWZ_0196,ہمارے علاقے میں ٹریفک کا نظام میں بہتری آئی ہے۔,Traffic,Positive,Medium,Urdu,Synthetic,False
+AWZ_0197,رہائشی بہتر ٹریفک کا نظام کو سراہتے ہیں۔,Traffic,Positive,Medium,Urdu,Synthetic,False
+AWZ_0198,ہم ٹریفک کا نظام میں حالیہ بہتری سے مطمئن ہیں۔,Traffic,Positive,Medium,Urdu,Synthetic,False
+AWZ_0199,Hamare ilaqay mein traffic ka nizam ki surat e haal bohat kharab hai.,Traffic,Negative,Medium,Roman Urdu,Synthetic,False
+AWZ_0200,Rehaishiyon ko traffic ka nizam ke hawalay se mushkilat hain.,Traffic,Negative,Medium,Roman Urdu,Synthetic,False
+AWZ_0201,Hum traffic ka nizam ki mojooda halat se mutmain nahi hain.,Traffic,Negative,Medium,Roman Urdu,Synthetic,False
+AWZ_0202,Hamare ilaqay mein traffic ka nizam ka muaina zaroori hai.,Traffic,Neutral,Medium,Roman Urdu,Synthetic,False
+AWZ_0203,Rehaishiyon ne traffic ka nizam ke baray mein report jama karwai hai.,Traffic,Neutral,Medium,Roman Urdu,Synthetic,False
+AWZ_0204,traffic ka nizam ki mojooda surat e haal ka jaiza lena chahiye.,Traffic,Neutral,Medium,Roman Urdu,Synthetic,False
+AWZ_0205,Hamare ilaqay mein traffic ka nizam mein behtari aayi hai.,Traffic,Positive,Medium,Roman Urdu,Synthetic,False
+AWZ_0206,Rehaishi behtar traffic ka nizam ko sarahte hain.,Traffic,Positive,Medium,Roman Urdu,Synthetic,False
+AWZ_0207,Hum traffic ka nizam mein haal hi ki behtari se mutmain hain.,Traffic,Positive,Medium,Roman Urdu,Synthetic,False
+AWZ_0208,The public services in our area is very poor.,General Complaints,Negative,Medium,English,Synthetic,False
+AWZ_0209,Residents are facing serious problems with public services.,General Complaints,Negative,Medium,English,Synthetic,False
+AWZ_0210,We are unhappy with the current condition of public services.,General Complaints,Negative,Medium,English,Synthetic,False
+AWZ_0211,The public services in our area needs an inspection.,General Complaints,Neutral,Medium,English,Synthetic,False
+AWZ_0212,Residents have submitted a report about public services.,General Complaints,Neutral,Medium,English,Synthetic,False
+AWZ_0213,The current condition of public services requires assessment.,General Complaints,Neutral,Medium,English,Synthetic,False
+AWZ_0214,The public services has improved in our area.,General Complaints,Positive,Medium,English,Synthetic,False
+AWZ_0215,Residents appreciate the better public services.,General Complaints,Positive,Medium,English,Synthetic,False
+AWZ_0216,We are satisfied with the recent improvement in public services.,General Complaints,Positive,Medium,English,Synthetic,False
+AWZ_0217,ہمارے علاقے میں عوامی خدمات کی صورتحال بہت خراب ہے۔,General Complaints,Negative,Medium,Urdu,Synthetic,False
+AWZ_0218,رہائشیوں کو عوامی خدمات کے حوالے سے مشکلات کا سامنا ہے۔,General Complaints,Negative,Medium,Urdu,Synthetic,False
+AWZ_0219,ہم عوامی خدمات کی موجودہ حالت سے مطمئن نہیں ہیں۔,General Complaints,Negative,Medium,Urdu,Synthetic,False
+AWZ_0220,ہمارے علاقے میں عوامی خدمات کا معائنہ ضروری ہے۔,General Complaints,Neutral,Medium,Urdu,Synthetic,False
+AWZ_0221,رہائشیوں نے عوامی خدمات کے بارے میں رپورٹ جمع کروائی ہے۔,General Complaints,Neutral,Medium,Urdu,Synthetic,False
+AWZ_0222,عوامی خدمات کی موجودہ صورتحال کا جائزہ لینا چاہیے۔,General Complaints,Neutral,Medium,Urdu,Synthetic,False
+AWZ_0223,ہمارے علاقے میں عوامی خدمات میں بہتری آئی ہے۔,General Complaints,Positive,Medium,Urdu,Synthetic,False
+AWZ_0224,رہائشی بہتر عوامی خدمات کو سراہتے ہیں۔,General Complaints,Positive,Medium,Urdu,Synthetic,False
+AWZ_0225,ہم عوامی خدمات میں حالیہ بہتری سے مطمئن ہیں۔,General Complaints,Positive,Medium,Urdu,Synthetic,False
+AWZ_0226,Hamare ilaqay mein awami khidmaat ki surat e haal bohat kharab hai.,General Complaints,Negative,Medium,Roman Urdu,Synthetic,False
+AWZ_0227,Rehaishiyon ko awami khidmaat ke hawalay se mushkilat hain.,General Complaints,Negative,Medium,Roman Urdu,Synthetic,False
+AWZ_0228,Hum awami khidmaat ki mojooda halat se mutmain nahi hain.,General Complaints,Negative,Medium,Roman Urdu,Synthetic,False
+AWZ_0229,Hamare ilaqay mein awami khidmaat ka muaina zaroori hai.,General Complaints,Neutral,Medium,Roman Urdu,Synthetic,False
+AWZ_0230,Rehaishiyon ne awami khidmaat ke baray mein report jama karwai hai.,General Complaints,Neutral,Medium,Roman Urdu,Synthetic,False
+AWZ_0231,awami khidmaat ki mojooda surat e haal ka jaiza lena chahiye.,General Complaints,Neutral,Medium,Roman Urdu,Synthetic,False
+AWZ_0232,Hamare ilaqay mein awami khidmaat mein behtari aayi hai.,General Complaints,Positive,Medium,Roman Urdu,Synthetic,False
+AWZ_0233,Rehaishi behtar awami khidmaat ko sarahte hain.,General Complaints,Positive,Medium,Roman Urdu,Synthetic,False
+AWZ_0234,Hum awami khidmaat mein haal hi ki behtari se mutmain hain.,General Complaints,Positive,Medium,Roman Urdu,Synthetic,False
+AWZ_0235,The poor water supply is affecting daily life.,Water Supply,Negative,Medium,English,Synthetic,False
+AWZ_0236,Residents are struggling because of inadequate water supply.,Water Supply,Negative,Medium,English,Synthetic,False
+AWZ_0237,Residents are requesting information about water supply.,Water Supply,Neutral,Medium,English,Synthetic,False
+AWZ_0238,The department has received a request regarding water supply.,Water Supply,Neutral,Medium,English,Synthetic,False
+AWZ_0239,The improved water supply has benefited local residents.,Water Supply,Positive,Medium,English,Synthetic,False
+AWZ_0240,Residents welcome the recent progress in water supply.,Water Supply,Positive,Medium,English,Synthetic,False
+AWZ_0241,ناقص پانی کی فراہمی روزمرہ زندگی کو متاثر کر رہی ہے۔,Water Supply,Negative,Medium,Urdu,Synthetic,False
+AWZ_0242,رہائشی خراب پانی کی فراہمی کی وجہ سے مشکلات کا سامنا کر رہے ہیں۔,Water Supply,Negative,Medium,Urdu,Synthetic,False
+AWZ_0243,رہائشی پانی کی فراہمی کے بارے میں معلومات چاہتے ہیں۔,Water Supply,Neutral,Medium,Urdu,Synthetic,False
+AWZ_0244,محکمے کو پانی کی فراہمی کے حوالے سے درخواست موصول ہوئی ہے۔,Water Supply,Neutral,Medium,Urdu,Synthetic,False
+AWZ_0245,بہتر پانی کی فراہمی سے مقامی رہائشیوں کو فائدہ ہوا ہے۔,Water Supply,Positive,Medium,Urdu,Synthetic,False
+AWZ_0246,رہائشی پانی کی فراہمی میں حالیہ پیش رفت کا خیر مقدم کرتے ہیں۔,Water Supply,Positive,Medium,Urdu,Synthetic,False
+AWZ_0247,Naqis pani ki farahmi rozmarra zindagi ko mutasir kar rahi hai.,Water Supply,Negative,Medium,Roman Urdu,Synthetic,False
+AWZ_0248,Rehaishi kharab pani ki farahmi ki wajah se mushkilat ka samna kar rahe hain.,Water Supply,Negative,Medium,Roman Urdu,Synthetic,False
+AWZ_0249,Rehaishi pani ki farahmi ke baray mein maloomat chahtay hain.,Water Supply,Neutral,Medium,Roman Urdu,Synthetic,False
+AWZ_0250,Mehkame ko pani ki farahmi ke hawalay se darkhwast mili hai.,Water Supply,Neutral,Medium,Roman Urdu,Synthetic,False
+AWZ_0251,Behtar pani ki farahmi se maqami rehaishiyon ko faida hua hai.,Water Supply,Positive,Medium,Roman Urdu,Synthetic,False
+AWZ_0252,Rehaishi pani ki farahmi mein haal hi ki taraqqi ka khair maqdam karte hain.,Water Supply,Positive,Medium,Roman Urdu,Synthetic,False
+AWZ_0253,The poor electricity service is affecting daily life.,Electricity,Negative,Medium,English,Synthetic,False
+AWZ_0254,Residents are struggling because of inadequate electricity service.,Electricity,Negative,Medium,English,Synthetic,False
+AWZ_0255,Residents are requesting information about electricity service.,Electricity,Neutral,Medium,English,Synthetic,False
+AWZ_0256,The department has received a request regarding electricity service.,Electricity,Neutral,Medium,English,Synthetic,False
+AWZ_0257,The improved electricity service has benefited local residents.,Electricity,Positive,Medium,English,Synthetic,False
+AWZ_0258,Residents welcome the recent progress in electricity service.,Electricity,Positive,Medium,English,Synthetic,False
+AWZ_0259,ناقص بجلی کی فراہمی روزمرہ زندگی کو متاثر کر رہی ہے۔,Electricity,Negative,Medium,Urdu,Synthetic,False
+AWZ_0260,رہائشی خراب بجلی کی فراہمی کی وجہ سے مشکلات کا سامنا کر رہے ہیں۔,Electricity,Negative,Medium,Urdu,Synthetic,False
+AWZ_0261,رہائشی بجلی کی فراہمی کے بارے میں معلومات چاہتے ہیں۔,Electricity,Neutral,Medium,Urdu,Synthetic,False
+AWZ_0262,محکمے کو بجلی کی فراہمی کے حوالے سے درخواست موصول ہوئی ہے۔,Electricity,Neutral,Medium,Urdu,Synthetic,False
+AWZ_0263,بہتر بجلی کی فراہمی سے مقامی رہائشیوں کو فائدہ ہوا ہے۔,Electricity,Positive,Medium,Urdu,Synthetic,False
+AWZ_0264,رہائشی بجلی کی فراہمی میں حالیہ پیش رفت کا خیر مقدم کرتے ہیں۔,Electricity,Positive,Medium,Urdu,Synthetic,False
+AWZ_0265,Naqis bijli ki farahmi rozmarra zindagi ko mutasir kar rahi hai.,Electricity,Negative,Medium,Roman Urdu,Synthetic,False
+AWZ_0266,Rehaishi kharab bijli ki farahmi ki wajah se mushkilat ka samna kar rahe hain.,Electricity,Negative,Medium,Roman Urdu,Synthetic,False
+AWZ_0267,Rehaishi bijli ki farahmi ke baray mein maloomat chahtay hain.,Electricity,Neutral,Medium,Roman Urdu,Synthetic,False
+AWZ_0268,Mehkame ko bijli ki farahmi ke hawalay se darkhwast mili hai.,Electricity,Neutral,Medium,Roman Urdu,Synthetic,False
+AWZ_0269,Behtar bijli ki farahmi se maqami rehaishiyon ko faida hua hai.,Electricity,Positive,Medium,Roman Urdu,Synthetic,False
+AWZ_0270,Rehaishi bijli ki farahmi mein haal hi ki taraqqi ka khair maqdam karte hain.,Electricity,Positive,Medium,Roman Urdu,Synthetic,False
+AWZ_0271,The poor sanitation services is affecting daily life.,Sanitation,Negative,Medium,English,Synthetic,False
+AWZ_0272,Residents are struggling because of inadequate sanitation services.,Sanitation,Negative,Medium,English,Synthetic,False
+AWZ_0273,Residents are requesting information about sanitation services.,Sanitation,Neutral,Medium,English,Synthetic,False
+AWZ_0274,The department has received a request regarding sanitation services.,Sanitation,Neutral,Medium,English,Synthetic,False
+AWZ_0275,The improved sanitation services has benefited local residents.,Sanitation,Positive,Medium,English,Synthetic,False
+AWZ_0276,Residents welcome the recent progress in sanitation services.,Sanitation,Positive,Medium,English,Synthetic,False
+AWZ_0277,ناقص صفائی کی خدمات روزمرہ زندگی کو متاثر کر رہی ہے۔,Sanitation,Negative,Medium,Urdu,Synthetic,False
+AWZ_0278,رہائشی خراب صفائی کی خدمات کی وجہ سے مشکلات کا سامنا کر رہے ہیں۔,Sanitation,Negative,Medium,Urdu,Synthetic,False
+AWZ_0279,رہائشی صفائی کی خدمات کے بارے میں معلومات چاہتے ہیں۔,Sanitation,Neutral,Medium,Urdu,Synthetic,False
+AWZ_0280,محکمے کو صفائی کی خدمات کے حوالے سے درخواست موصول ہوئی ہے۔,Sanitation,Neutral,Medium,Urdu,Synthetic,False
+AWZ_0281,بہتر صفائی کی خدمات سے مقامی رہائشیوں کو فائدہ ہوا ہے۔,Sanitation,Positive,Medium,Urdu,Synthetic,False
+AWZ_0282,رہائشی صفائی کی خدمات میں حالیہ پیش رفت کا خیر مقدم کرتے ہیں۔,Sanitation,Positive,Medium,Urdu,Synthetic,False
+AWZ_0283,Naqis safai ki khidmaat rozmarra zindagi ko mutasir kar rahi hai.,Sanitation,Negative,Medium,Roman Urdu,Synthetic,False
+AWZ_0284,Rehaishi kharab safai ki khidmaat ki wajah se mushkilat ka samna kar rahe hain.,Sanitation,Negative,Medium,Roman Urdu,Synthetic,False
+AWZ_0285,Rehaishi safai ki khidmaat ke baray mein maloomat chahtay hain.,Sanitation,Neutral,Medium,Roman Urdu,Synthetic,False
+AWZ_0286,Mehkame ko safai ki khidmaat ke hawalay se darkhwast mili hai.,Sanitation,Neutral,Medium,Roman Urdu,Synthetic,False
+AWZ_0287,Behtar safai ki khidmaat se maqami rehaishiyon ko faida hua hai.,Sanitation,Positive,Medium,Roman Urdu,Synthetic,False
+AWZ_0288,Rehaishi safai ki khidmaat mein haal hi ki taraqqi ka khair maqdam karte hain.,Sanitation,Positive,Medium,Roman Urdu,Synthetic,False
+AWZ_0289,The poor healthcare services is affecting daily life.,Healthcare,Negative,Medium,English,Synthetic,False
+AWZ_0290,Residents are struggling because of inadequate healthcare services.,Healthcare,Negative,Medium,English,Synthetic,False
+AWZ_0291,Residents are requesting information about healthcare services.,Healthcare,Neutral,Medium,English,Synthetic,False
+AWZ_0292,The department has received a request regarding healthcare services.,Healthcare,Neutral,Medium,English,Synthetic,False
+AWZ_0293,The improved healthcare services has benefited local residents.,Healthcare,Positive,Medium,English,Synthetic,False
+AWZ_0294,Residents welcome the recent progress in healthcare services.,Healthcare,Positive,Medium,English,Synthetic,False
+AWZ_0295,ناقص صحت کی خدمات روزمرہ زندگی کو متاثر کر رہی ہے۔,Healthcare,Negative,Medium,Urdu,Synthetic,False
+AWZ_0296,رہائشی خراب صحت کی خدمات کی وجہ سے مشکلات کا سامنا کر رہے ہیں۔,Healthcare,Negative,Medium,Urdu,Synthetic,False
+AWZ_0297,رہائشی صحت کی خدمات کے بارے میں معلومات چاہتے ہیں۔,Healthcare,Neutral,Medium,Urdu,Synthetic,False
+AWZ_0298,محکمے کو صحت کی خدمات کے حوالے سے درخواست موصول ہوئی ہے۔,Healthcare,Neutral,Medium,Urdu,Synthetic,False
+AWZ_0299,بہتر صحت کی خدمات سے مقامی رہائشیوں کو فائدہ ہوا ہے۔,Healthcare,Positive,Medium,Urdu,Synthetic,False
+AWZ_0300,رہائشی صحت کی خدمات میں حالیہ پیش رفت کا خیر مقدم کرتے ہیں۔,Healthcare,Positive,Medium,Urdu,Synthetic,False
+AWZ_0301,Naqis sehat ki khidmaat rozmarra zindagi ko mutasir kar rahi hai.,Healthcare,Negative,Medium,Roman Urdu,Synthetic,False
+AWZ_0302,Rehaishi kharab sehat ki khidmaat ki wajah se mushkilat ka samna kar rahe hain.,Healthcare,Negative,Medium,Roman Urdu,Synthetic,False
+AWZ_0303,Rehaishi sehat ki khidmaat ke baray mein maloomat chahtay hain.,Healthcare,Neutral,Medium,Roman Urdu,Synthetic,False
+AWZ_0304,Mehkame ko sehat ki khidmaat ke hawalay se darkhwast mili hai.,Healthcare,Neutral,Medium,Roman Urdu,Synthetic,False
+AWZ_0305,Behtar sehat ki khidmaat se maqami rehaishiyon ko faida hua hai.,Healthcare,Positive,Medium,Roman Urdu,Synthetic,False
+AWZ_0306,Rehaishi sehat ki khidmaat mein haal hi ki taraqqi ka khair maqdam karte hain.,Healthcare,Positive,Medium,Roman Urdu,Synthetic,False
+AWZ_0307,The poor education facilities is affecting daily life.,Education,Negative,Medium,English,Synthetic,False
+AWZ_0308,Residents are struggling because of inadequate education facilities.,Education,Negative,Medium,English,Synthetic,False
+AWZ_0309,Residents are requesting information about education facilities.,Education,Neutral,Medium,English,Synthetic,False
+AWZ_0310,The department has received a request regarding education facilities.,Education,Neutral,Medium,English,Synthetic,False
+AWZ_0311,The improved education facilities has benefited local residents.,Education,Positive,Medium,English,Synthetic,False
+AWZ_0312,Residents welcome the recent progress in education facilities.,Education,Positive,Medium,English,Synthetic,False
+AWZ_0313,ناقص تعلیمی سہولیات روزمرہ زندگی کو متاثر کر رہی ہے۔,Education,Negative,Medium,Urdu,Synthetic,False
+AWZ_0314,رہائشی خراب تعلیمی سہولیات کی وجہ سے مشکلات کا سامنا کر رہے ہیں۔,Education,Negative,Medium,Urdu,Synthetic,False
+AWZ_0315,رہائشی تعلیمی سہولیات کے بارے میں معلومات چاہتے ہیں۔,Education,Neutral,Medium,Urdu,Synthetic,False
+AWZ_0316,محکمے کو تعلیمی سہولیات کے حوالے سے درخواست موصول ہوئی ہے۔,Education,Neutral,Medium,Urdu,Synthetic,False
+AWZ_0317,بہتر تعلیمی سہولیات سے مقامی رہائشیوں کو فائدہ ہوا ہے۔,Education,Positive,Medium,Urdu,Synthetic,False
+AWZ_0318,رہائشی تعلیمی سہولیات میں حالیہ پیش رفت کا خیر مقدم کرتے ہیں۔,Education,Positive,Medium,Urdu,Synthetic,False
+AWZ_0319,Naqis taleemi sahuliyat rozmarra zindagi ko mutasir kar rahi hai.,Education,Negative,Medium,Roman Urdu,Synthetic,False
+AWZ_0320,Rehaishi kharab taleemi sahuliyat ki wajah se mushkilat ka samna kar rahe hain.,Education,Negative,Medium,Roman Urdu,Synthetic,False
+AWZ_0321,Rehaishi taleemi sahuliyat ke baray mein maloomat chahtay hain.,Education,Neutral,Medium,Roman Urdu,Synthetic,False
+AWZ_0322,Mehkame ko taleemi sahuliyat ke hawalay se darkhwast mili hai.,Education,Neutral,Medium,Roman Urdu,Synthetic,False
+AWZ_0323,Behtar taleemi sahuliyat se maqami rehaishiyon ko faida hua hai.,Education,Positive,Medium,Roman Urdu,Synthetic,False
+AWZ_0324,Rehaishi taleemi sahuliyat mein haal hi ki taraqqi ka khair maqdam karte hain.,Education,Positive,Medium,Roman Urdu,Synthetic,False
+AWZ_0325,The poor traffic management is affecting daily life.,Traffic,Negative,Medium,English,Synthetic,False
+AWZ_0326,Residents are struggling because of inadequate traffic management.,Traffic,Negative,Medium,English,Synthetic,False
+AWZ_0327,Residents are requesting information about traffic management.,Traffic,Neutral,Medium,English,Synthetic,False
+AWZ_0328,The department has received a request regarding traffic management.,Traffic,Neutral,Medium,English,Synthetic,False
+AWZ_0329,The improved traffic management has benefited local residents.,Traffic,Positive,Medium,English,Synthetic,False
+AWZ_0330,Residents welcome the recent progress in traffic management.,Traffic,Positive,Medium,English,Synthetic,False
+AWZ_0331,ناقص ٹریفک کا انتظام روزمرہ زندگی کو متاثر کر رہی ہے۔,Traffic,Negative,Medium,Urdu,Synthetic,False
+AWZ_0332,رہائشی خراب ٹریفک کا انتظام کی وجہ سے مشکلات کا سامنا کر رہے ہیں۔,Traffic,Negative,Medium,Urdu,Synthetic,False
+AWZ_0333,رہائشی ٹریفک کا انتظام کے بارے میں معلومات چاہتے ہیں۔,Traffic,Neutral,Medium,Urdu,Synthetic,False
+AWZ_0334,محکمے کو ٹریفک کا انتظام کے حوالے سے درخواست موصول ہوئی ہے۔,Traffic,Neutral,Medium,Urdu,Synthetic,False
+AWZ_0335,بہتر ٹریفک کا انتظام سے مقامی رہائشیوں کو فائدہ ہوا ہے۔,Traffic,Positive,Medium,Urdu,Synthetic,False
+AWZ_0336,رہائشی ٹریفک کا انتظام میں حالیہ پیش رفت کا خیر مقدم کرتے ہیں۔,Traffic,Positive,Medium,Urdu,Synthetic,False
+AWZ_0337,Naqis traffic ka intizam rozmarra zindagi ko mutasir kar rahi hai.,Traffic,Negative,Medium,Roman Urdu,Synthetic,False
+AWZ_0338,Rehaishi kharab traffic ka intizam ki wajah se mushkilat ka samna kar rahe hain.,Traffic,Negative,Medium,Roman Urdu,Synthetic,False
+AWZ_0339,Rehaishi traffic ka intizam ke baray mein maloomat chahtay hain.,Traffic,Neutral,Medium,Roman Urdu,Synthetic,False
+AWZ_0340,Mehkame ko traffic ka intizam ke hawalay se darkhwast mili hai.,Traffic,Neutral,Medium,Roman Urdu,Synthetic,False
+AWZ_0341,Behtar traffic ka intizam se maqami rehaishiyon ko faida hua hai.,Traffic,Positive,Medium,Roman Urdu,Synthetic,False
+AWZ_0342,Rehaishi traffic ka intizam mein haal hi ki taraqqi ka khair maqdam karte hain.,Traffic,Positive,Medium,Roman Urdu,Synthetic,False
+AWZ_0343,The poor public services is affecting daily life.,General Complaints,Negative,Medium,English,Synthetic,False
+AWZ_0344,Residents are struggling because of inadequate public services.,General Complaints,Negative,Medium,English,Synthetic,False
+AWZ_0345,Residents are requesting information about public services.,General Complaints,Neutral,Medium,English,Synthetic,False
+AWZ_0346,The department has received a request regarding public services.,General Complaints,Neutral,Medium,English,Synthetic,False
+AWZ_0347,The improved public services has benefited local residents.,General Complaints,Positive,Medium,English,Synthetic,False
+AWZ_0348,Residents welcome the recent progress in public services.,General Complaints,Positive,Medium,English,Synthetic,False
+AWZ_0349,ناقص عوامی خدمات روزمرہ زندگی کو متاثر کر رہی ہے۔,General Complaints,Negative,Medium,Urdu,Synthetic,False
+AWZ_0350,رہائشی خراب عوامی خدمات کی وجہ سے مشکلات کا سامنا کر رہے ہیں۔,General Complaints,Negative,Medium,Urdu,Synthetic,False
+AWZ_0351,رہائشی عوامی خدمات کے بارے میں معلومات چاہتے ہیں۔,General Complaints,Neutral,Medium,Urdu,Synthetic,False
+AWZ_0352,محکمے کو عوامی خدمات کے حوالے سے درخواست موصول ہوئی ہے۔,General Complaints,Neutral,Medium,Urdu,Synthetic,False
+AWZ_0353,بہتر عوامی خدمات سے مقامی رہائشیوں کو فائدہ ہوا ہے۔,General Complaints,Positive,Medium,Urdu,Synthetic,False
+AWZ_0354,رہائشی عوامی خدمات میں حالیہ پیش رفت کا خیر مقدم کرتے ہیں۔,General Complaints,Positive,Medium,Urdu,Synthetic,False
+AWZ_0355,Naqis awami khidmaat rozmarra zindagi ko mutasir kar rahi hai.,General Complaints,Negative,Medium,Roman Urdu,Synthetic,False
+AWZ_0356,Rehaishi kharab awami khidmaat ki wajah se mushkilat ka samna kar rahe hain.,General Complaints,Negative,Medium,Roman Urdu,Synthetic,False
+AWZ_0357,Rehaishi awami khidmaat ke baray mein maloomat chahtay hain.,General Complaints,Neutral,Medium,Roman Urdu,Synthetic,False
+AWZ_0358,Mehkame ko awami khidmaat ke hawalay se darkhwast mili hai.,General Complaints,Neutral,Medium,Roman Urdu,Synthetic,False
+AWZ_0359,Behtar awami khidmaat se maqami rehaishiyon ko faida hua hai.,General Complaints,Positive,Medium,Roman Urdu,Synthetic,False
+AWZ_0360,Rehaishi awami khidmaat mein haal hi ki taraqqi ka khair maqdam karte hain.,General Complaints,Positive,Medium,Roman Urdu,Synthetic,False

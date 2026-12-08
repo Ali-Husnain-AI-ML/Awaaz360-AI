@@ -1,0 +1,12 @@
+Awaaz360 Transformer Evaluation
+Total samples: 360
+
+              precision    recall  f1-score   support
+
+    negative       0.66      1.00      0.80       120
+     neutral       0.99      0.62      0.77       120
+    positive       1.00      0.86      0.92       120
+
+    accuracy                           0.83       360
+   macro avg       0.88      0.83      0.83       360
+weighted avg       0.88      0.83      0.83       360

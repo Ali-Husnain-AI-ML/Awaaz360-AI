@@ -1,0 +1,14 @@
+﻿venv/
+.venv/
+__pycache__/
+*.py[cod]
+.env
+.env.*
+!.env.example
+frontend/node_modules/
+frontend/dist/
+data/processed/citizen_feedback_submissions.csv
+data/processed/*.backup.csv
+data/processed/*.xlsx
+data/processed/*.csv
+!data/processed/multilingual_balanced_360.csv

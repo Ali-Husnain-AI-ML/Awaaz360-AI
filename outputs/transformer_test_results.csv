@@ -1,0 +1,10 @@
+﻿language,text,transformer_label,confidence
+English,The road is badly damaged and needs urgent repair.,negative,0.8723
+English,The water supply has improved in our area.,positive,0.8471
+English,The electricity service is acceptable.,positive,0.6279
+Urdu,ہمارے علاقے میں پانی کی فراہمی کا مسئلہ ہے۔,negative,0.5999
+Urdu,ہم اپنے علاقے میں بہتر صفائی سے مطمئن ہیں۔,positive,0.7266
+Urdu,سڑکوں کی حالت بہت خراب ہے۔,negative,0.899
+Roman Urdu,Hamare ilaqay mein bijli ka masla hal ho gaya hai.,negative,0.4846
+Roman Urdu,Hamari gali ki sarak bohat kharab hai.,negative,0.5467
+Roman Urdu,Pani ki supply theek hai.,neutral,0.39
